@@ -7,7 +7,7 @@
 **apples, eggs, milk, bread**         
 1. coffee      
 2. kite       
-3. parrot      
+3. 'parrot'      
 ###Bye.
 
 
