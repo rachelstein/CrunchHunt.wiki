@@ -7,7 +7,7 @@
 ```
 apples, eggs, milk, bread           
 ```
-[X]coffee      
+- []coffee      
 2. kite       
 3. `parrot`  
 
