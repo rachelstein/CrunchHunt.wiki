@@ -5,7 +5,7 @@
 
 >I like to think in my brain.       
 ```
-**apples, eggs, milk, bread**         
+apples, eggs, milk, bread           
 ```
 1. coffee      
 2. kite       
